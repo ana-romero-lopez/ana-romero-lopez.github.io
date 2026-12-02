@@ -187,6 +187,9 @@
     }
       /* PARTS */
     .part { background: var(--white); }
+    #lab { background: var(--cream); }
+    #lab .case { background: var(--white); }
+    .lab-status { display: inline-block; font-size: .7rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--navy); border: 1px solid var(--navy); border-radius: 100px; padding: .2rem .7rem; margin-left: .5rem; vertical-align: middle; }
     #campaigns { background: var(--cream-dark); }
     #campaigns .case { background: var(--white); }
     .subhead { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 600; color: var(--black); margin: 3.2rem 0 .6rem; }
@@ -236,6 +239,7 @@
       <li><a href="#analysis">Analysis</a></li>
       <li><a href="#campaigns">Campaigns</a></li>
       <li><a href="#ai">AI &amp; Automation</a></li>
+      <li><a href="#lab">Lab</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -618,6 +622,54 @@
           <p>An automated pipeline connected to academic databases that classifies papers with LLM nodes and synthesises qualitative findings on ADHD, dyslexia and AI-assisted cognition.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- PART 4 · LAB -->
+  <section id="lab" class="part">
+    <div class="section-inner">
+      <p class="section-label">Part 4 · Lab</p>
+      <h2 class="section-title">Built for what&rsquo;s next</h2>
+      <p class="section-intro">Products I am designing for marketing teams that need to scale: more creatives, more markets and faster decisions, without handing their judgement to AI. Working prototypes, not finished products, shared openly while they are tested.</p>
+      <div class="section-divider"></div>
+
+      <!-- CASE 07 -->
+      <article class="case">
+        <div class="case-head">
+          <div class="case-number">07</div>
+          <div>
+            <div class="case-tag">Creative decision-making · Product design · AI <span class="lab-status">Prototype</span></div>
+            <div class="case-role">Role: Concept, product design and build · TypeScript, React, Claude API, Python</div>
+            <h3 class="case-title">Memory: pick creatives the way your audience sees them, in five seconds</h3>
+          </div>
+        </div>
+        <div class="case-body">
+          <div>
+            <div class="case-block"><h4>Challenge</h4>
+              <p>Scaling teams produce more creatives than they can debate. Reviews happen with every option on the table at once, so nobody judges the first second a real person gets, and the safe option wins because it is the hardest to criticise. Generative AI makes this worse: the volume grows and many options look alike.</p></div>
+            <div class="case-block"><h4>What I built</h4>
+              <ul>
+                <li><strong>A memory-game mechanic:</strong> creatives start face down, flip all at once, and you have 5 seconds to tap the ones that stop you, in order. Then they turn back over and you mark the ones you remember. What survives impact and recall is what you work on.</li>
+                <li><strong>Brief-driven generator:</strong> a deck spread from solid branding to disruptive, so risky ideas compete on equal terms with safe ones. Brand colours, contrast and layout are checked automatically.</li>
+                <li><strong>A &ldquo;memory&rdquo; of your taste:</strong> the round becomes a summary of what stopped you and why, which Claude uses to propose 12 new creatives. AI widens the range; the person decides.</li>
+                <li><strong>Privacy by design:</strong> your own creatives never leave the browser.</li>
+                <li><strong>Weekly trends pipeline:</strong> abstract traits from ads in the market (composition, hook, colour, text density) feed the generator. No third-party copy or images stored.</li>
+              </ul></div>
+          </div>
+          <div class="case-media">
+            <img src="memory-cover.jpg" alt="Five sample creatives in a row, two face down and three face up, from institutional to disruptive"/>
+            <img src="memory-landing.jpg" alt="Memory landing page: pick your creatives the way your audience sees them, in one second"/>
+            <p class="caption">Sample deck of a fictional brand and the game&rsquo;s landing page (interface in Spanish). Not a scientific test and not a substitute for testing with a real audience.</p>
+            <a href="#contact" class="btn-primary" style="justify-self:start;padding:.7rem 1.4rem;font-size:.8rem">Try it with your team →</a>
+          </div>
+        </div>
+        <div class="case-results">
+          <div><span class="result-num">5 s</span><span class="result-label">To pick what stops you, like a real first impression</span></div>
+          <div><span class="result-num">2 layers</span><span class="result-label">Rule-based generator plus Claude, with the same visual checks</span></div>
+          <div><span class="result-num">3</span><span class="result-label">Browser engines tested, accessibility to WCAG 2.1 AA</span></div>
+          <div><span class="result-num">0</span><span class="result-label">User images sent to any server</span></div>
+        </div>
+      </article>
     </div>
   </section>
 
