@@ -719,21 +719,23 @@
         <details class="fold"><summary>Read the case</summary>
         <div class="case-body">
           <div>
-            <div class="case-block"><h4>Challenge</h4>
-              <p>Reviewing CPL, CTR, CPM and frequency campaign by campaign is time-consuming, and performance drops are often detected only after the budget has been spent. Turning the numbers into the right action also requires context.</p></div>
-            <div class="case-block"><h4>What I built</h4>
+            <div class="case-block"><h4>The problem</h4>
+              <p>Reviewing CPL, CTR, CPM and frequency campaign by campaign is time-consuming, and performance drops are often detected only after the budget has been spent. Turning the numbers into the right action also requires context, pattern recognition and time, every single day.</p></div>
+            <div class="case-block"><h4>Method | five steps, once a day</h4>
               <ul>
-                <li><strong>Daily pipeline at 6:00:</strong> pulls every campaign from the Meta Marketing API and compares the last 7 days with the previous 7.</li>
-                <li><strong>Threshold alerts</strong> on CTR, CPL, CPM and frequency, with CPL calculated on lead actions only.</li>
-                <li><strong>AI differential diagnosis (Claude API):</strong> the prompt requires the model to cross at least two metrics and assign one of nine root causes, such as creative fatigue, audience saturation, delivery restriction or a post-click funnel issue.</li>
-                <li><strong>Actionable output:</strong> for each campaign, a priority level, a specific action, its rationale and one common mistake to avoid.</li>
-                <li><strong>HTML email report</strong> with colour-coded week-on-week changes.</li>
+                <li><strong>1. Extract.</strong> Pulls every campaign in the ad account from the Meta Marketing API, with one paginated insights request per time window.</li>
+                <li><strong>2. Compare.</strong> Puts the last 7 days against the previous 7 and calculates the delta for spend, CTR, CPC, CPM and frequency. CPL is built from real lead actions only, never from clicks or video views.</li>
+                <li><strong>3. Flag.</strong> Marks the campaigns that cross a configurable threshold: CTR drop above 20%, CPL rise above 25%, CPM rise above 30%, or frequency above 3.</li>
+                <li><strong>4. Diagnose.</strong> Sends the flags and metrics to the Claude API, which has to cross at least two metrics before choosing one of nine root causes (creative fatigue, audience saturation, delivery restriction, learning phase, a post-click funnel issue&hellip;) and is never allowed to diagnose from a single number.</li>
+                <li><strong>5. Deliver.</strong> For each campaign: a priority, a specific action, its rationale and one common mistake to avoid, inside a colour-coded HTML email with a plain-text fallback.</li>
               </ul></div>
+            <div class="case-block"><h4>Open source</h4>
+              <p>The full pipeline, the script, the thresholds, the prompt and the email template, is public and reproducible with synthetic data: <a href="https://github.com/ana-romero-lopez/meta-ads-ai-monitor" target="_blank" rel="noopener" style="color:var(--navy);text-decoration:none;font-weight:600">github.com/ana-romero-lopez/meta-ads-ai-monitor</a>.</p></div>
           </div>
           <div class="case-media">
             <img src="meta-email-full.jpg" alt="Daily Meta Ads report email with AI diagnosis"/>
             <p class="caption">Daily report generated with synthetic campaign data.</p>
-            <a href="https://github.com/ana-romero-lopez/meta-ads-ai-monitor" target="_blank" rel="noopener" class="btn-primary" style="justify-self:start;padding:.7rem 1.4rem;font-size:.8rem">View the code on GitHub →</a>
+            <a href="https://github.com/ana-romero-lopez/meta-ads-ai-monitor" target="_blank" rel="noopener" class="btn-primary" style="justify-self:start;padding:.7rem 1.4rem;font-size:.8rem">Open source | view the code on GitHub →</a>
           </div>
         </div>
         <div class="case-results">
@@ -981,7 +983,7 @@
         <a href="#" class="btn-primary" id="contact-email" rel="nofollow">✉️ &nbsp;Email me</a>
         <div class="contact-links">
           <a href="https://www.linkedin.com/in/ana-romero-l%C3%B3pez-9795b0378" class="contact-link" target="_blank" rel="noopener">🔗 LinkedIn</a>
-          <a href="Ana%20Romero%20Portfolio%202026.pdf" class="contact-link" target="_blank">📄 Portfolio PDF</a>
+          <a href="Ana-Romero-Portfolio-2026.pdf" class="contact-link" target="_blank">📄 Portfolio PDF</a>
         </div>
       </div>
     </div>
